@@ -2,19 +2,39 @@ public import JSON
 
 extension Amazon.DynamoDB {
     public static func origin(region: String = "us-east-1") -> String {
-        "https://dynamodb.\(region).amazonaws.com"
+        var address = ""
+        address.reserveCapacity(31 + region.utf8.count)
+        address += "https://dynamodb."
+        address += region
+        address += ".amazonaws.com"
+        return address
     }
 
     public static func dualStackOrigin(region: String = "us-east-1") -> String {
-        "https://dynamodb.\(region).api.aws"
+        var address = ""
+        address.reserveCapacity(25 + region.utf8.count)
+        address += "https://dynamodb."
+        address += region
+        address += ".api.aws"
+        return address
     }
 
     public static func fipsOrigin(region: String = "us-east-1") -> String {
-        "https://dynamodb-fips.\(region).amazonaws.com"
+        var address = ""
+        address.reserveCapacity(36 + region.utf8.count)
+        address += "https://dynamodb-fips."
+        address += region
+        address += ".amazonaws.com"
+        return address
     }
 
     public static func fipsDualStackOrigin(region: String = "us-east-1") -> String {
-        "https://dynamodb-fips.\(region).api.aws"
+        var address = ""
+        address.reserveCapacity(30 + region.utf8.count)
+        address += "https://dynamodb-fips."
+        address += region
+        address += ".api.aws"
+        return address
     }
 }
 
