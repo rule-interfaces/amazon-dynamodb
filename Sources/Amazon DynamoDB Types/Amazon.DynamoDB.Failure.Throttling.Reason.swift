@@ -2,9 +2,9 @@ import Coder_Macros
 public import JSON
 public import JSON_Macros
 
-extension Amazon.DynamoDB.Failure {
+extension Amazon.DynamoDB.Failure.Throttling {
     @Coded(keys: .snake, nulls: .omitted)
-    public struct ThrottlingReason: Hashable, Sendable, JSON.Coded {
+    public struct Reason: Hashable, Sendable, JSON.Coded {
         @Named("reason")
         public var reason: String?
         @Named("resource")

@@ -2,9 +2,9 @@ import Coder_Macros
 public import JSON
 public import JSON_Macros
 
-extension Amazon.DynamoDB.Failure {
+extension Amazon.DynamoDB.Failure.Cancellation {
     @Coded(keys: .snake, nulls: .omitted)
-    public struct CancellationReason: Hashable, Sendable, JSON.Coded {
+    public struct Reason: Hashable, Sendable, JSON.Coded {
         @Named("Code")
         public var code: String?
         @Named("Message")

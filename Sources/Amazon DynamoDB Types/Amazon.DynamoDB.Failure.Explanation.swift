@@ -14,20 +14,20 @@ extension Amazon.DynamoDB.Failure {
         @Named("Item")
         var item: [String: Amazon.DynamoDB.AttributeValue]?
         @Named("CancellationReasons")
-        var cancellations: [Amazon.DynamoDB.Failure.CancellationReason]?
+        var cancellations: [Amazon.DynamoDB.Failure.Cancellation.Reason]?
         @Named("ThrottlingReasons")
-        var throttles: [Amazon.DynamoDB.Failure.ThrottlingReason]?
+        var throttles: [Amazon.DynamoDB.Failure.Throttling.Reason]?
         @Named("throttlingReasons")
-        var throttling: [Amazon.DynamoDB.Failure.ThrottlingReason]?
+        var throttling: [Amazon.DynamoDB.Failure.Throttling.Reason]?
 
         init(
             type: String? = nil,
             message: String? = nil,
             words: String? = nil,
             item: [String: Amazon.DynamoDB.AttributeValue]? = nil,
-            cancellations: [Amazon.DynamoDB.Failure.CancellationReason]? = nil,
-            throttles: [Amazon.DynamoDB.Failure.ThrottlingReason]? = nil,
-            throttling: [Amazon.DynamoDB.Failure.ThrottlingReason]? = nil
+            cancellations: [Amazon.DynamoDB.Failure.Cancellation.Reason]? = nil,
+            throttles: [Amazon.DynamoDB.Failure.Throttling.Reason]? = nil,
+            throttling: [Amazon.DynamoDB.Failure.Throttling.Reason]? = nil
         ) {
             self.type = type
             self.message = message
