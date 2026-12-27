@@ -1,0 +1,15 @@
+import Coder_Macros
+public import JSON
+public import JSON_Macros
+
+extension Amazon.DynamoDB {
+    @Coded(keys: .snake, nulls: .omitted)
+    public struct Replica: Hashable, Sendable, JSON.Coded {
+        @Named("RegionName")
+        public var regionName: String?
+
+        public init(regionName: String? = nil) {
+            self.regionName = regionName
+        }
+    }
+}

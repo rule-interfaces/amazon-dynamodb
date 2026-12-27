@@ -1,0 +1,1258 @@
+{
+  "calls": {
+    "POST /#X-Amz-Target=DynamoDB_20120810.BatchExecuteStatement": "batchExecuteStatement",
+    "POST /#X-Amz-Target=DynamoDB_20120810.BatchGetItem": "batchGetItem",
+    "POST /#X-Amz-Target=DynamoDB_20120810.BatchWriteItem": "batchWriteItem",
+    "POST /#X-Amz-Target=DynamoDB_20120810.CancelBulkOperation": "cancelBulkOperation",
+    "POST /#X-Amz-Target=DynamoDB_20120810.CreateBackup": "createBackup",
+    "POST /#X-Amz-Target=DynamoDB_20120810.CreateGlobalTable": "createGlobalTable",
+    "POST /#X-Amz-Target=DynamoDB_20120810.CreateTable": "createTable",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DeleteBackup": "deleteBackup",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DeleteItem": "deleteItem",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DeleteResourcePolicy": "deleteResourcePolicy",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DeleteTable": "deleteTable",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DescribeBackup": "describeBackup",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DescribeBulkOperation": "describeBulkOperation",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DescribeContinuousBackups": "describeContinuousBackups",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DescribeContributorInsights": "describeContributorInsights",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DescribeEndpoints": "describeEndpoints",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DescribeExport": "describeExport",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DescribeGlobalTable": "describeGlobalTable",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DescribeGlobalTableSettings": "describeGlobalTableSettings",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DescribeImport": "describeImport",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DescribeKinesisStreamingDestination": "describeKinesisStreamingDestination",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DescribeLimits": "describeLimits",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DescribeTable": "describeTable",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DescribeTableReplicaAutoScaling": "describeTableReplicaAutoScaling",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DescribeTimeToLive": "describeTimeToLive",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DisableKinesisStreamingDestination": "disableKinesisStreamingDestination",
+    "POST /#X-Amz-Target=DynamoDB_20120810.EnableKinesisStreamingDestination": "enableKinesisStreamingDestination",
+    "POST /#X-Amz-Target=DynamoDB_20120810.ExecuteStatement": "executeStatement",
+    "POST /#X-Amz-Target=DynamoDB_20120810.ExecuteTransaction": "executeTransaction",
+    "POST /#X-Amz-Target=DynamoDB_20120810.ExportTableToPointInTime": "exportTableToPointInTime",
+    "POST /#X-Amz-Target=DynamoDB_20120810.GetItem": "getItem",
+    "POST /#X-Amz-Target=DynamoDB_20120810.GetResourcePolicy": "getResourcePolicy",
+    "POST /#X-Amz-Target=DynamoDB_20120810.ImportTable": "importTable",
+    "POST /#X-Amz-Target=DynamoDB_20120810.ListBackups": "listBackups",
+    "POST /#X-Amz-Target=DynamoDB_20120810.ListBulkOperations": "listBulkOperations",
+    "POST /#X-Amz-Target=DynamoDB_20120810.ListContributorInsights": "listContributorInsights",
+    "POST /#X-Amz-Target=DynamoDB_20120810.ListExports": "listExports",
+    "POST /#X-Amz-Target=DynamoDB_20120810.ListGlobalTables": "listGlobalTables",
+    "POST /#X-Amz-Target=DynamoDB_20120810.ListImports": "listImports",
+    "POST /#X-Amz-Target=DynamoDB_20120810.ListTables": "listTables",
+    "POST /#X-Amz-Target=DynamoDB_20120810.ListTagsOfResource": "listTagsOfResource",
+    "POST /#X-Amz-Target=DynamoDB_20120810.PutItem": "putItem",
+    "POST /#X-Amz-Target=DynamoDB_20120810.PutResourcePolicy": "putResourcePolicy",
+    "POST /#X-Amz-Target=DynamoDB_20120810.Query": "query",
+    "POST /#X-Amz-Target=DynamoDB_20120810.RestoreTableFromBackup": "restoreTableFromBackup",
+    "POST /#X-Amz-Target=DynamoDB_20120810.RestoreTableToPointInTime": "restoreTableToPointInTime",
+    "POST /#X-Amz-Target=DynamoDB_20120810.Scan": "scan",
+    "POST /#X-Amz-Target=DynamoDB_20120810.SearchVectors": "searchVectors",
+    "POST /#X-Amz-Target=DynamoDB_20120810.StartBulkPutItems": "startBulkPutItems",
+    "POST /#X-Amz-Target=DynamoDB_20120810.TagResource": "tagResource",
+    "POST /#X-Amz-Target=DynamoDB_20120810.TransactGetItems": "transactGetItems",
+    "POST /#X-Amz-Target=DynamoDB_20120810.TransactWriteItems": "transactWriteItems",
+    "POST /#X-Amz-Target=DynamoDB_20120810.UntagResource": "untagResource",
+    "POST /#X-Amz-Target=DynamoDB_20120810.UpdateContinuousBackups": "updateContinuousBackups",
+    "POST /#X-Amz-Target=DynamoDB_20120810.UpdateContributorInsights": "updateContributorInsights",
+    "POST /#X-Amz-Target=DynamoDB_20120810.UpdateGlobalTable": "updateGlobalTable",
+    "POST /#X-Amz-Target=DynamoDB_20120810.UpdateGlobalTableSettings": "updateGlobalTableSettings",
+    "POST /#X-Amz-Target=DynamoDB_20120810.UpdateItem": "updateItem",
+    "POST /#X-Amz-Target=DynamoDB_20120810.UpdateKinesisStreamingDestination": "updateKinesisStreamingDestination",
+    "POST /#X-Amz-Target=DynamoDB_20120810.UpdateTable": "updateTable",
+    "POST /#X-Amz-Target=DynamoDB_20120810.UpdateTableReplicaAutoScaling": "updateTableReplicaAutoScaling",
+    "POST /#X-Amz-Target=DynamoDB_20120810.UpdateTimeToLive": "updateTimeToLive"
+  },
+  "cases": {
+    "Amazon.DynamoDB.API.Request.BatchExecuteStatement.ReturnConsumedCapacity": {
+      "INDEXES": "indexes",
+      "NONE": "none",
+      "TOTAL": "total"
+    },
+    "Amazon.DynamoDB.API.Request.BatchGetItem.ReturnConsumedCapacity": {
+      "INDEXES": "indexes",
+      "NONE": "none",
+      "TOTAL": "total"
+    },
+    "Amazon.DynamoDB.API.Request.BatchWriteItem.ReturnConsumedCapacity": {
+      "INDEXES": "indexes",
+      "NONE": "none",
+      "TOTAL": "total"
+    },
+    "Amazon.DynamoDB.API.Request.BatchWriteItem.ReturnItemCollectionMetrics": {
+      "NONE": "none",
+      "SIZE": "size"
+    },
+    "Amazon.DynamoDB.API.Request.CreateTable.BillingMode": {
+      "PAY_PER_REQUEST": "payPerRequest",
+      "PROVISIONED": "provisioned"
+    },
+    "Amazon.DynamoDB.API.Request.CreateTable.GlobalTableSettingsReplicationMode": {
+      "DISABLED": "disabled",
+      "ENABLED": "enabled",
+      "ENABLED_WITH_OVERRIDES": "enabledWithOverrides"
+    },
+    "Amazon.DynamoDB.API.Request.CreateTable.TableClass": {
+      "STANDARD": "standard",
+      "STANDARD_INFREQUENT_ACCESS": "standardInfrequentAccess"
+    },
+    "Amazon.DynamoDB.API.Request.DeleteItem.ConditionalOperator": {
+      "AND": "and",
+      "OR": "or"
+    },
+    "Amazon.DynamoDB.API.Request.DeleteItem.ReturnConsumedCapacity": {
+      "INDEXES": "indexes",
+      "NONE": "none",
+      "TOTAL": "total"
+    },
+    "Amazon.DynamoDB.API.Request.DeleteItem.ReturnItemCollectionMetrics": {
+      "NONE": "none",
+      "SIZE": "size"
+    },
+    "Amazon.DynamoDB.API.Request.DeleteItem.ReturnValues": {
+      "ALL_NEW": "allNew",
+      "ALL_OLD": "allOld",
+      "NONE": "none",
+      "UPDATED_NEW": "updatedNew",
+      "UPDATED_OLD": "updatedOld"
+    },
+    "Amazon.DynamoDB.API.Request.DeleteItem.ReturnValuesOnConditionCheckFailure": {
+      "ALL_OLD": "allOld",
+      "NONE": "none"
+    },
+    "Amazon.DynamoDB.API.Request.ExecuteStatement.ReturnConsumedCapacity": {
+      "INDEXES": "indexes",
+      "NONE": "none",
+      "TOTAL": "total"
+    },
+    "Amazon.DynamoDB.API.Request.ExecuteStatement.ReturnValuesOnConditionCheckFailure": {
+      "ALL_OLD": "allOld",
+      "NONE": "none"
+    },
+    "Amazon.DynamoDB.API.Request.ExecuteTransaction.ReturnConsumedCapacity": {
+      "INDEXES": "indexes",
+      "NONE": "none",
+      "TOTAL": "total"
+    },
+    "Amazon.DynamoDB.API.Request.ExportTableToPointInTime.ExportFormat": {
+      "DYNAMODB_JSON": "dynamodbJson",
+      "ION": "ion"
+    },
+    "Amazon.DynamoDB.API.Request.ExportTableToPointInTime.ExportType": {
+      "FULL_EXPORT": "fullExport",
+      "INCREMENTAL_EXPORT": "incrementalExport"
+    },
+    "Amazon.DynamoDB.API.Request.ExportTableToPointInTime.S3SseAlgorithm": {
+      "AES256": "aes256",
+      "KMS": "kms"
+    },
+    "Amazon.DynamoDB.API.Request.GetItem.ReturnConsumedCapacity": {
+      "INDEXES": "indexes",
+      "NONE": "none",
+      "TOTAL": "total"
+    },
+    "Amazon.DynamoDB.API.Request.ImportTable.InputCompressionType": {
+      "GZIP": "gzip",
+      "NONE": "none",
+      "ZSTD": "zstd"
+    },
+    "Amazon.DynamoDB.API.Request.ImportTable.InputFormat": {
+      "CSV": "csv",
+      "DYNAMODB_JSON": "dynamodbJson",
+      "ION": "ion"
+    },
+    "Amazon.DynamoDB.API.Request.ListBackups.BackupType": {
+      "ALL": "all",
+      "AWS_BACKUP": "awsBackup",
+      "SYSTEM": "system",
+      "USER": "user"
+    },
+    "Amazon.DynamoDB.API.Request.PutItem.ConditionalOperator": {
+      "AND": "and",
+      "OR": "or"
+    },
+    "Amazon.DynamoDB.API.Request.PutItem.ReturnConsumedCapacity": {
+      "INDEXES": "indexes",
+      "NONE": "none",
+      "TOTAL": "total"
+    },
+    "Amazon.DynamoDB.API.Request.PutItem.ReturnItemCollectionMetrics": {
+      "NONE": "none",
+      "SIZE": "size"
+    },
+    "Amazon.DynamoDB.API.Request.PutItem.ReturnValues": {
+      "ALL_NEW": "allNew",
+      "ALL_OLD": "allOld",
+      "NONE": "none",
+      "UPDATED_NEW": "updatedNew",
+      "UPDATED_OLD": "updatedOld"
+    },
+    "Amazon.DynamoDB.API.Request.PutItem.ReturnValuesOnConditionCheckFailure": {
+      "ALL_OLD": "allOld",
+      "NONE": "none"
+    },
+    "Amazon.DynamoDB.API.Request.Query.ConditionalOperator": {
+      "AND": "and",
+      "OR": "or"
+    },
+    "Amazon.DynamoDB.API.Request.Query.ReturnConsumedCapacity": {
+      "INDEXES": "indexes",
+      "NONE": "none",
+      "TOTAL": "total"
+    },
+    "Amazon.DynamoDB.API.Request.Query.Select": {
+      "ALL_ATTRIBUTES": "allAttributes",
+      "ALL_PROJECTED_ATTRIBUTES": "allProjectedAttributes",
+      "COUNT": "count",
+      "SPECIFIC_ATTRIBUTES": "specificAttributes"
+    },
+    "Amazon.DynamoDB.API.Request.RestoreTableFromBackup.BillingModeOverride": {
+      "PAY_PER_REQUEST": "payPerRequest",
+      "PROVISIONED": "provisioned"
+    },
+    "Amazon.DynamoDB.API.Request.RestoreTableToPointInTime.BillingModeOverride": {
+      "PAY_PER_REQUEST": "payPerRequest",
+      "PROVISIONED": "provisioned"
+    },
+    "Amazon.DynamoDB.API.Request.Scan.ConditionalOperator": {
+      "AND": "and",
+      "OR": "or"
+    },
+    "Amazon.DynamoDB.API.Request.Scan.ReturnConsumedCapacity": {
+      "INDEXES": "indexes",
+      "NONE": "none",
+      "TOTAL": "total"
+    },
+    "Amazon.DynamoDB.API.Request.Scan.Select": {
+      "ALL_ATTRIBUTES": "allAttributes",
+      "ALL_PROJECTED_ATTRIBUTES": "allProjectedAttributes",
+      "COUNT": "count",
+      "SPECIFIC_ATTRIBUTES": "specificAttributes"
+    },
+    "Amazon.DynamoDB.API.Request.SearchVectors.ReturnConsumedCapacity": {
+      "INDEXES": "indexes",
+      "NONE": "none",
+      "TOTAL": "total"
+    },
+    "Amazon.DynamoDB.API.Request.StartBulkPutItems.PerformanceTier": {
+      "ACCELERATED": "accelerated",
+      "STANDARD": "standard"
+    },
+    "Amazon.DynamoDB.API.Request.TransactGetItems.ReturnConsumedCapacity": {
+      "INDEXES": "indexes",
+      "NONE": "none",
+      "TOTAL": "total"
+    },
+    "Amazon.DynamoDB.API.Request.TransactWriteItems.ReturnConsumedCapacity": {
+      "INDEXES": "indexes",
+      "NONE": "none",
+      "TOTAL": "total"
+    },
+    "Amazon.DynamoDB.API.Request.TransactWriteItems.ReturnItemCollectionMetrics": {
+      "NONE": "none",
+      "SIZE": "size"
+    },
+    "Amazon.DynamoDB.API.Request.UpdateContributorInsights.ContributorInsightsAction": {
+      "DISABLE": "disable",
+      "ENABLE": "enable"
+    },
+    "Amazon.DynamoDB.API.Request.UpdateContributorInsights.ContributorInsightsMode": {
+      "ACCESSED_AND_THROTTLED_KEYS": "accessedAndThrottledKeys",
+      "THROTTLED_KEYS": "throttledKeys"
+    },
+    "Amazon.DynamoDB.API.Request.UpdateGlobalTableSettings.GlobalTableBillingMode": {
+      "PAY_PER_REQUEST": "payPerRequest",
+      "PROVISIONED": "provisioned"
+    },
+    "Amazon.DynamoDB.API.Request.UpdateItem.ConditionalOperator": {
+      "AND": "and",
+      "OR": "or"
+    },
+    "Amazon.DynamoDB.API.Request.UpdateItem.ReturnConsumedCapacity": {
+      "INDEXES": "indexes",
+      "NONE": "none",
+      "TOTAL": "total"
+    },
+    "Amazon.DynamoDB.API.Request.UpdateItem.ReturnItemCollectionMetrics": {
+      "NONE": "none",
+      "SIZE": "size"
+    },
+    "Amazon.DynamoDB.API.Request.UpdateItem.ReturnValues": {
+      "ALL_NEW": "allNew",
+      "ALL_OLD": "allOld",
+      "NONE": "none",
+      "UPDATED_NEW": "updatedNew",
+      "UPDATED_OLD": "updatedOld"
+    },
+    "Amazon.DynamoDB.API.Request.UpdateItem.ReturnValuesOnConditionCheckFailure": {
+      "ALL_OLD": "allOld",
+      "NONE": "none"
+    },
+    "Amazon.DynamoDB.API.Request.UpdateTable.BillingMode": {
+      "PAY_PER_REQUEST": "payPerRequest",
+      "PROVISIONED": "provisioned"
+    },
+    "Amazon.DynamoDB.API.Request.UpdateTable.GlobalTableSettingsReplicationMode": {
+      "DISABLED": "disabled",
+      "ENABLED": "enabled",
+      "ENABLED_WITH_OVERRIDES": "enabledWithOverrides"
+    },
+    "Amazon.DynamoDB.API.Request.UpdateTable.MultiRegionConsistency": {
+      "EVENTUAL": "eventual",
+      "STRONG": "strong"
+    },
+    "Amazon.DynamoDB.API.Request.UpdateTable.TableClass": {
+      "STANDARD": "standard",
+      "STANDARD_INFREQUENT_ACCESS": "standardInfrequentAccess"
+    },
+    "Amazon.DynamoDB.AttributeDefinition.AttributeType": {
+      "B": "b",
+      "N": "n",
+      "S": "s"
+    },
+    "Amazon.DynamoDB.AttributeValue": {},
+    "Amazon.DynamoDB.AttributeValueUpdate.Action": {
+      "ADD": "add",
+      "DELETE": "delete",
+      "PUT": "put"
+    },
+    "Amazon.DynamoDB.BackupDetails.BackupStatus": {
+      "AVAILABLE": "available",
+      "CREATING": "creating",
+      "DELETED": "deleted"
+    },
+    "Amazon.DynamoDB.BackupDetails.BackupType": {
+      "AWS_BACKUP": "awsBackup",
+      "SYSTEM": "system",
+      "USER": "user"
+    },
+    "Amazon.DynamoDB.BackupSummary.BackupStatus": {
+      "AVAILABLE": "available",
+      "CREATING": "creating",
+      "DELETED": "deleted"
+    },
+    "Amazon.DynamoDB.BackupSummary.BackupType": {
+      "AWS_BACKUP": "awsBackup",
+      "SYSTEM": "system",
+      "USER": "user"
+    },
+    "Amazon.DynamoDB.BatchStatementError.Code": {
+      "AccessDenied": "accessDenied",
+      "ConditionalCheckFailed": "conditionalCheckFailed",
+      "DuplicateItem": "duplicateItem",
+      "InternalServerError": "internalServerError",
+      "ItemCollectionSizeLimitExceeded": "itemCollectionSizeLimitExceeded",
+      "ProvisionedThroughputExceeded": "provisionedThroughputExceeded",
+      "RequestLimitExceeded": "requestLimitExceeded",
+      "ResourceNotFound": "resourceNotFound",
+      "ThrottlingError": "throttlingError",
+      "TransactionConflict": "transactionConflict",
+      "ValidationError": "validationError"
+    },
+    "Amazon.DynamoDB.BatchStatementRequest.ReturnValuesOnConditionCheckFailure": {
+      "ALL_OLD": "allOld",
+      "NONE": "none"
+    },
+    "Amazon.DynamoDB.BillingModeSummary.BillingMode": {
+      "PAY_PER_REQUEST": "payPerRequest",
+      "PROVISIONED": "provisioned"
+    },
+    "Amazon.DynamoDB.BulkOperationDescription.BulkOperationStatus": {
+      "CANCELLED": "cancelled",
+      "CANCELLING": "cancelling",
+      "COMPLETED": "completed",
+      "COMPLETED_WITH_ERRORS": "completedWithErrors",
+      "FAILED": "failed",
+      "IN_PROGRESS": "inProgress"
+    },
+    "Amazon.DynamoDB.BulkOperationDescription.PerformanceTier": {
+      "ACCELERATED": "accelerated",
+      "STANDARD": "standard"
+    },
+    "Amazon.DynamoDB.BulkOperationSummary.BulkOperationStatus": {
+      "CANCELLED": "cancelled",
+      "CANCELLING": "cancelling",
+      "COMPLETED": "completed",
+      "COMPLETED_WITH_ERRORS": "completedWithErrors",
+      "FAILED": "failed",
+      "IN_PROGRESS": "inProgress"
+    },
+    "Amazon.DynamoDB.CancelBulkOperationOutput.BulkOperationStatus": {
+      "CANCELLED": "cancelled",
+      "CANCELLING": "cancelling",
+      "COMPLETED": "completed",
+      "COMPLETED_WITH_ERRORS": "completedWithErrors",
+      "FAILED": "failed",
+      "IN_PROGRESS": "inProgress"
+    },
+    "Amazon.DynamoDB.Condition.ComparisonOperator": {
+      "BEGINS_WITH": "beginsWith",
+      "BETWEEN": "between",
+      "CONTAINS": "contains",
+      "EQ": "eq",
+      "GE": "ge",
+      "GT": "gt",
+      "IN": "in",
+      "LE": "le",
+      "LT": "lt",
+      "NE": "ne",
+      "NOT_CONTAINS": "notContains",
+      "NOT_NULL": "notNull",
+      "NULL": "null"
+    },
+    "Amazon.DynamoDB.ConditionCheck.ReturnValuesOnConditionCheckFailure": {
+      "ALL_OLD": "allOld",
+      "NONE": "none"
+    },
+    "Amazon.DynamoDB.ContinuousBackupsDescription.ContinuousBackupsStatus": {
+      "DISABLED": "disabled",
+      "ENABLED": "enabled"
+    },
+    "Amazon.DynamoDB.ContributorInsightsSummary.ContributorInsightsMode": {
+      "ACCESSED_AND_THROTTLED_KEYS": "accessedAndThrottledKeys",
+      "THROTTLED_KEYS": "throttledKeys"
+    },
+    "Amazon.DynamoDB.ContributorInsightsSummary.ContributorInsightsStatus": {
+      "DISABLED": "disabled",
+      "DISABLING": "disabling",
+      "ENABLED": "enabled",
+      "ENABLING": "enabling",
+      "FAILED": "failed"
+    },
+    "Amazon.DynamoDB.CreateReplicationGroupMemberAction.TableClassOverride": {
+      "STANDARD": "standard",
+      "STANDARD_INFREQUENT_ACCESS": "standardInfrequentAccess"
+    },
+    "Amazon.DynamoDB.CreateVectorIndexAction.DistanceFunction": {
+      "COSINE": "cosine",
+      "DOT_PRODUCT": "dotProduct",
+      "EUCLIDEAN": "euclidean"
+    },
+    "Amazon.DynamoDB.Delete.ReturnValuesOnConditionCheckFailure": {
+      "ALL_OLD": "allOld",
+      "NONE": "none"
+    },
+    "Amazon.DynamoDB.DescribeContributorInsightsOutput.ContributorInsightsMode": {
+      "ACCESSED_AND_THROTTLED_KEYS": "accessedAndThrottledKeys",
+      "THROTTLED_KEYS": "throttledKeys"
+    },
+    "Amazon.DynamoDB.DescribeContributorInsightsOutput.ContributorInsightsStatus": {
+      "DISABLED": "disabled",
+      "DISABLING": "disabling",
+      "ENABLED": "enabled",
+      "ENABLING": "enabling",
+      "FAILED": "failed"
+    },
+    "Amazon.DynamoDB.DisassociateReplicationGroupMemberAction.DisassociationMode": {
+      "WAIT_FOR_REPLICATION": "waitForReplication"
+    },
+    "Amazon.DynamoDB.EnableKinesisStreamingConfiguration.ApproximateCreationDateTimePrecision": {
+      "MICROSECOND": "microsecond",
+      "MILLISECOND": "millisecond"
+    },
+    "Amazon.DynamoDB.ExpectedAttributeValue.ComparisonOperator": {
+      "BEGINS_WITH": "beginsWith",
+      "BETWEEN": "between",
+      "CONTAINS": "contains",
+      "EQ": "eq",
+      "GE": "ge",
+      "GT": "gt",
+      "IN": "in",
+      "LE": "le",
+      "LT": "lt",
+      "NE": "ne",
+      "NOT_CONTAINS": "notContains",
+      "NOT_NULL": "notNull",
+      "NULL": "null"
+    },
+    "Amazon.DynamoDB.ExportDescription.ExportFormat": {
+      "DYNAMODB_JSON": "dynamodbJson",
+      "ION": "ion"
+    },
+    "Amazon.DynamoDB.ExportDescription.ExportStatus": {
+      "COMPLETED": "completed",
+      "FAILED": "failed",
+      "IN_PROGRESS": "inProgress"
+    },
+    "Amazon.DynamoDB.ExportDescription.ExportType": {
+      "FULL_EXPORT": "fullExport",
+      "INCREMENTAL_EXPORT": "incrementalExport"
+    },
+    "Amazon.DynamoDB.ExportDescription.S3SseAlgorithm": {
+      "AES256": "aes256",
+      "KMS": "kms"
+    },
+    "Amazon.DynamoDB.ExportSummary.ExportStatus": {
+      "COMPLETED": "completed",
+      "FAILED": "failed",
+      "IN_PROGRESS": "inProgress"
+    },
+    "Amazon.DynamoDB.ExportSummary.ExportType": {
+      "FULL_EXPORT": "fullExport",
+      "INCREMENTAL_EXPORT": "incrementalExport"
+    },
+    "Amazon.DynamoDB.GlobalSecondaryIndexDescription.IndexStatus": {
+      "ACTIVE": "active",
+      "CREATING": "creating",
+      "DELETING": "deleting",
+      "UPDATING": "updating"
+    },
+    "Amazon.DynamoDB.GlobalSecondaryIndexWarmThroughputDescription.Status": {
+      "ACTIVE": "active",
+      "CREATING": "creating",
+      "DELETING": "deleting",
+      "UPDATING": "updating"
+    },
+    "Amazon.DynamoDB.GlobalTableDescription.GlobalTableStatus": {
+      "ACTIVE": "active",
+      "CREATING": "creating",
+      "DELETING": "deleting",
+      "UPDATING": "updating"
+    },
+    "Amazon.DynamoDB.GlobalTableWitnessDescription.WitnessStatus": {
+      "ACTIVE": "active",
+      "CREATING": "creating",
+      "DELETING": "deleting"
+    },
+    "Amazon.DynamoDB.ImportSummary.ImportStatus": {
+      "CANCELLED": "cancelled",
+      "CANCELLING": "cancelling",
+      "COMPLETED": "completed",
+      "FAILED": "failed",
+      "IN_PROGRESS": "inProgress"
+    },
+    "Amazon.DynamoDB.ImportSummary.InputFormat": {
+      "CSV": "csv",
+      "DYNAMODB_JSON": "dynamodbJson",
+      "ION": "ion"
+    },
+    "Amazon.DynamoDB.ImportTableDescription.ImportStatus": {
+      "CANCELLED": "cancelled",
+      "CANCELLING": "cancelling",
+      "COMPLETED": "completed",
+      "FAILED": "failed",
+      "IN_PROGRESS": "inProgress"
+    },
+    "Amazon.DynamoDB.ImportTableDescription.InputCompressionType": {
+      "GZIP": "gzip",
+      "NONE": "none",
+      "ZSTD": "zstd"
+    },
+    "Amazon.DynamoDB.ImportTableDescription.InputFormat": {
+      "CSV": "csv",
+      "DYNAMODB_JSON": "dynamodbJson",
+      "ION": "ion"
+    },
+    "Amazon.DynamoDB.IncrementalExportSpecification.ExportViewType": {
+      "NEW_AND_OLD_IMAGES": "newAndOldImages",
+      "NEW_IMAGE": "newImage"
+    },
+    "Amazon.DynamoDB.InputS3Configuration.InputCompressionType": {
+      "GZIP": "gzip",
+      "NONE": "none",
+      "ZSTD": "zstd"
+    },
+    "Amazon.DynamoDB.InputS3Configuration.InputFormat": {
+      "DYNAMODB_JSON": "dynamodbJson",
+      "ION": "ion"
+    },
+    "Amazon.DynamoDB.KeySchemaElement.KeyType": {
+      "HASH": "hash",
+      "RANGE": "range"
+    },
+    "Amazon.DynamoDB.KinesisDataStreamDestination.ApproximateCreationDateTimePrecision": {
+      "MICROSECOND": "microsecond",
+      "MILLISECOND": "millisecond"
+    },
+    "Amazon.DynamoDB.KinesisDataStreamDestination.DestinationStatus": {
+      "ACTIVE": "active",
+      "DISABLED": "disabled",
+      "DISABLING": "disabling",
+      "ENABLE_FAILED": "enableFailed",
+      "ENABLING": "enabling",
+      "UPDATING": "updating"
+    },
+    "Amazon.DynamoDB.KinesisStreamingDestinationOutput.DestinationStatus": {
+      "ACTIVE": "active",
+      "DISABLED": "disabled",
+      "DISABLING": "disabling",
+      "ENABLE_FAILED": "enableFailed",
+      "ENABLING": "enabling",
+      "UPDATING": "updating"
+    },
+    "Amazon.DynamoDB.OutputS3Configuration.OutputType": {
+      "CONDITION_CHECK_FAILURE": "conditionCheckFailure",
+      "ERROR": "error"
+    },
+    "Amazon.DynamoDB.OutputS3Configuration.S3SseAlgorithm": {
+      "AES256": "aes256",
+      "KMS": "kms"
+    },
+    "Amazon.DynamoDB.ParameterizedStatement.ReturnValuesOnConditionCheckFailure": {
+      "ALL_OLD": "allOld",
+      "NONE": "none"
+    },
+    "Amazon.DynamoDB.PointInTimeRecoveryDescription.PointInTimeRecoveryStatus": {
+      "DISABLED": "disabled",
+      "ENABLED": "enabled"
+    },
+    "Amazon.DynamoDB.Projection.ProjectionType": {
+      "ALL": "all",
+      "INCLUDE": "include",
+      "KEYS_ONLY": "keysOnly"
+    },
+    "Amazon.DynamoDB.Put.ReturnValuesOnConditionCheckFailure": {
+      "ALL_OLD": "allOld",
+      "NONE": "none"
+    },
+    "Amazon.DynamoDB.ReplicaAutoScalingDescription.ReplicaStatus": {
+      "ACTIVE": "active",
+      "ARCHIVED": "archived",
+      "ARCHIVING": "archiving",
+      "CREATING": "creating",
+      "CREATION_FAILED": "creationFailed",
+      "DELETING": "deleting",
+      "INACCESSIBLE_ENCRYPTION_CREDENTIALS": "inaccessibleEncryptionCredentials",
+      "REGION_DISABLED": "regionDisabled",
+      "REPLICATION_NOT_AUTHORIZED": "replicationNotAuthorized",
+      "UPDATING": "updating"
+    },
+    "Amazon.DynamoDB.ReplicaDescription.GlobalTableSettingsReplicationMode": {
+      "DISABLED": "disabled",
+      "ENABLED": "enabled",
+      "ENABLED_WITH_OVERRIDES": "enabledWithOverrides"
+    },
+    "Amazon.DynamoDB.ReplicaDescription.ReplicaStatus": {
+      "ACTIVE": "active",
+      "ARCHIVED": "archived",
+      "ARCHIVING": "archiving",
+      "CREATING": "creating",
+      "CREATION_FAILED": "creationFailed",
+      "DELETING": "deleting",
+      "INACCESSIBLE_ENCRYPTION_CREDENTIALS": "inaccessibleEncryptionCredentials",
+      "REGION_DISABLED": "regionDisabled",
+      "REPLICATION_NOT_AUTHORIZED": "replicationNotAuthorized",
+      "UPDATING": "updating"
+    },
+    "Amazon.DynamoDB.ReplicaGlobalSecondaryIndexAutoScalingDescription.IndexStatus": {
+      "ACTIVE": "active",
+      "CREATING": "creating",
+      "DELETING": "deleting",
+      "UPDATING": "updating"
+    },
+    "Amazon.DynamoDB.ReplicaGlobalSecondaryIndexSettingsDescription.IndexStatus": {
+      "ACTIVE": "active",
+      "CREATING": "creating",
+      "DELETING": "deleting",
+      "UPDATING": "updating"
+    },
+    "Amazon.DynamoDB.ReplicaSettingsDescription.ReplicaStatus": {
+      "ACTIVE": "active",
+      "ARCHIVED": "archived",
+      "ARCHIVING": "archiving",
+      "CREATING": "creating",
+      "CREATION_FAILED": "creationFailed",
+      "DELETING": "deleting",
+      "INACCESSIBLE_ENCRYPTION_CREDENTIALS": "inaccessibleEncryptionCredentials",
+      "REGION_DISABLED": "regionDisabled",
+      "REPLICATION_NOT_AUTHORIZED": "replicationNotAuthorized",
+      "UPDATING": "updating"
+    },
+    "Amazon.DynamoDB.ReplicaSettingsUpdate.ReplicaTableClass": {
+      "STANDARD": "standard",
+      "STANDARD_INFREQUENT_ACCESS": "standardInfrequentAccess"
+    },
+    "Amazon.DynamoDB.SSEDescription.SSEType": {
+      "AES256": "aes256",
+      "KMS": "kms"
+    },
+    "Amazon.DynamoDB.SSEDescription.Status": {
+      "DISABLED": "disabled",
+      "DISABLING": "disabling",
+      "ENABLED": "enabled",
+      "ENABLING": "enabling",
+      "UPDATING": "updating"
+    },
+    "Amazon.DynamoDB.SSESpecification.SSEType": {
+      "AES256": "aes256",
+      "KMS": "kms"
+    },
+    "Amazon.DynamoDB.SearchSchemaElement.SearchSchemaElementType": {
+      "HASH": "hash",
+      "INLINE_FILTER": "inlineFilter"
+    },
+    "Amazon.DynamoDB.SourceTableDetails.BillingMode": {
+      "PAY_PER_REQUEST": "payPerRequest",
+      "PROVISIONED": "provisioned"
+    },
+    "Amazon.DynamoDB.StreamSpecification.StreamViewType": {
+      "KEYS_ONLY": "keysOnly",
+      "NEW_AND_OLD_IMAGES": "newAndOldImages",
+      "NEW_IMAGE": "newImage",
+      "OLD_IMAGE": "oldImage"
+    },
+    "Amazon.DynamoDB.TableAutoScalingDescription.TableStatus": {
+      "ACTIVE": "active",
+      "ARCHIVED": "archived",
+      "ARCHIVING": "archiving",
+      "CREATING": "creating",
+      "DELETING": "deleting",
+      "INACCESSIBLE_ENCRYPTION_CREDENTIALS": "inaccessibleEncryptionCredentials",
+      "REPLICATION_NOT_AUTHORIZED": "replicationNotAuthorized",
+      "UPDATING": "updating"
+    },
+    "Amazon.DynamoDB.TableClassSummary.TableClass": {
+      "STANDARD": "standard",
+      "STANDARD_INFREQUENT_ACCESS": "standardInfrequentAccess"
+    },
+    "Amazon.DynamoDB.TableCreationParameters.BillingMode": {
+      "PAY_PER_REQUEST": "payPerRequest",
+      "PROVISIONED": "provisioned"
+    },
+    "Amazon.DynamoDB.TableDescription.GlobalTableSettingsReplicationMode": {
+      "DISABLED": "disabled",
+      "ENABLED": "enabled",
+      "ENABLED_WITH_OVERRIDES": "enabledWithOverrides"
+    },
+    "Amazon.DynamoDB.TableDescription.MultiRegionConsistency": {
+      "EVENTUAL": "eventual",
+      "STRONG": "strong"
+    },
+    "Amazon.DynamoDB.TableDescription.TableStatus": {
+      "ACTIVE": "active",
+      "ARCHIVED": "archived",
+      "ARCHIVING": "archiving",
+      "CREATING": "creating",
+      "DELETING": "deleting",
+      "INACCESSIBLE_ENCRYPTION_CREDENTIALS": "inaccessibleEncryptionCredentials",
+      "REPLICATION_NOT_AUTHORIZED": "replicationNotAuthorized",
+      "UPDATING": "updating"
+    },
+    "Amazon.DynamoDB.TableWarmThroughputDescription.Status": {
+      "ACTIVE": "active",
+      "ARCHIVED": "archived",
+      "ARCHIVING": "archiving",
+      "CREATING": "creating",
+      "DELETING": "deleting",
+      "INACCESSIBLE_ENCRYPTION_CREDENTIALS": "inaccessibleEncryptionCredentials",
+      "REPLICATION_NOT_AUTHORIZED": "replicationNotAuthorized",
+      "UPDATING": "updating"
+    },
+    "Amazon.DynamoDB.TimeToLiveDescription.TimeToLiveStatus": {
+      "DISABLED": "disabled",
+      "DISABLING": "disabling",
+      "ENABLED": "enabled",
+      "ENABLING": "enabling"
+    },
+    "Amazon.DynamoDB.Update.ReturnValuesOnConditionCheckFailure": {
+      "ALL_OLD": "allOld",
+      "NONE": "none"
+    },
+    "Amazon.DynamoDB.UpdateContributorInsightsOutput.ContributorInsightsMode": {
+      "ACCESSED_AND_THROTTLED_KEYS": "accessedAndThrottledKeys",
+      "THROTTLED_KEYS": "throttledKeys"
+    },
+    "Amazon.DynamoDB.UpdateContributorInsightsOutput.ContributorInsightsStatus": {
+      "DISABLED": "disabled",
+      "DISABLING": "disabling",
+      "ENABLED": "enabled",
+      "ENABLING": "enabling",
+      "FAILED": "failed"
+    },
+    "Amazon.DynamoDB.UpdateKinesisStreamingConfiguration.ApproximateCreationDateTimePrecision": {
+      "MICROSECOND": "microsecond",
+      "MILLISECOND": "millisecond"
+    },
+    "Amazon.DynamoDB.UpdateKinesisStreamingDestinationOutput.DestinationStatus": {
+      "ACTIVE": "active",
+      "DISABLED": "disabled",
+      "DISABLING": "disabling",
+      "ENABLE_FAILED": "enableFailed",
+      "ENABLING": "enabling",
+      "UPDATING": "updating"
+    },
+    "Amazon.DynamoDB.UpdateReplicationGroupMemberAction.TableClassOverride": {
+      "STANDARD": "standard",
+      "STANDARD_INFREQUENT_ACCESS": "standardInfrequentAccess"
+    },
+    "Amazon.DynamoDB.VectorIndex.DistanceFunction": {
+      "COSINE": "cosine",
+      "DOT_PRODUCT": "dotProduct",
+      "EUCLIDEAN": "euclidean"
+    },
+    "Amazon.DynamoDB.VectorIndexDescription.DistanceFunction": {
+      "COSINE": "cosine",
+      "DOT_PRODUCT": "dotProduct",
+      "EUCLIDEAN": "euclidean"
+    },
+    "Amazon.DynamoDB.VectorIndexDescription.IndexStatus": {
+      "ACTIVE": "active",
+      "CREATING": "creating",
+      "DELETING": "deleting",
+      "UPDATING": "updating"
+    },
+    "Amazon.DynamoDB.VectorIndexInfo.DistanceFunction": {
+      "COSINE": "cosine",
+      "DOT_PRODUCT": "dotProduct",
+      "EUCLIDEAN": "euclidean"
+    }
+  },
+  "nested": [
+    "Amazon.DynamoDB.API.Request.BatchExecuteStatement",
+    "Amazon.DynamoDB.API.Request.BatchExecuteStatement.ReturnConsumedCapacity",
+    "Amazon.DynamoDB.API.Request.BatchGetItem",
+    "Amazon.DynamoDB.API.Request.BatchGetItem.ReturnConsumedCapacity",
+    "Amazon.DynamoDB.API.Request.BatchWriteItem",
+    "Amazon.DynamoDB.API.Request.BatchWriteItem.ReturnConsumedCapacity",
+    "Amazon.DynamoDB.API.Request.BatchWriteItem.ReturnItemCollectionMetrics",
+    "Amazon.DynamoDB.API.Request.CancelBulkOperation",
+    "Amazon.DynamoDB.API.Request.CreateBackup",
+    "Amazon.DynamoDB.API.Request.CreateGlobalTable",
+    "Amazon.DynamoDB.API.Request.CreateTable",
+    "Amazon.DynamoDB.API.Request.CreateTable.BillingMode",
+    "Amazon.DynamoDB.API.Request.CreateTable.GlobalTableSettingsReplicationMode",
+    "Amazon.DynamoDB.API.Request.CreateTable.TableClass",
+    "Amazon.DynamoDB.API.Request.DeleteBackup",
+    "Amazon.DynamoDB.API.Request.DeleteItem",
+    "Amazon.DynamoDB.API.Request.DeleteItem.ConditionalOperator",
+    "Amazon.DynamoDB.API.Request.DeleteItem.ReturnConsumedCapacity",
+    "Amazon.DynamoDB.API.Request.DeleteItem.ReturnItemCollectionMetrics",
+    "Amazon.DynamoDB.API.Request.DeleteItem.ReturnValues",
+    "Amazon.DynamoDB.API.Request.DeleteItem.ReturnValuesOnConditionCheckFailure",
+    "Amazon.DynamoDB.API.Request.DeleteResourcePolicy",
+    "Amazon.DynamoDB.API.Request.DeleteTable",
+    "Amazon.DynamoDB.API.Request.DescribeBackup",
+    "Amazon.DynamoDB.API.Request.DescribeBulkOperation",
+    "Amazon.DynamoDB.API.Request.DescribeContinuousBackups",
+    "Amazon.DynamoDB.API.Request.DescribeContributorInsights",
+    "Amazon.DynamoDB.API.Request.DescribeEndpoints",
+    "Amazon.DynamoDB.API.Request.DescribeExport",
+    "Amazon.DynamoDB.API.Request.DescribeGlobalTable",
+    "Amazon.DynamoDB.API.Request.DescribeGlobalTableSettings",
+    "Amazon.DynamoDB.API.Request.DescribeImport",
+    "Amazon.DynamoDB.API.Request.DescribeKinesisStreamingDestination",
+    "Amazon.DynamoDB.API.Request.DescribeLimits",
+    "Amazon.DynamoDB.API.Request.DescribeTable",
+    "Amazon.DynamoDB.API.Request.DescribeTableReplicaAutoScaling",
+    "Amazon.DynamoDB.API.Request.DescribeTimeToLive",
+    "Amazon.DynamoDB.API.Request.DisableKinesisStreamingDestination",
+    "Amazon.DynamoDB.API.Request.EnableKinesisStreamingDestination",
+    "Amazon.DynamoDB.API.Request.ExecuteStatement",
+    "Amazon.DynamoDB.API.Request.ExecuteStatement.ReturnConsumedCapacity",
+    "Amazon.DynamoDB.API.Request.ExecuteStatement.ReturnValuesOnConditionCheckFailure",
+    "Amazon.DynamoDB.API.Request.ExecuteTransaction",
+    "Amazon.DynamoDB.API.Request.ExecuteTransaction.ReturnConsumedCapacity",
+    "Amazon.DynamoDB.API.Request.ExportTableToPointInTime",
+    "Amazon.DynamoDB.API.Request.ExportTableToPointInTime.ExportFormat",
+    "Amazon.DynamoDB.API.Request.ExportTableToPointInTime.ExportType",
+    "Amazon.DynamoDB.API.Request.ExportTableToPointInTime.S3SseAlgorithm",
+    "Amazon.DynamoDB.API.Request.GetItem",
+    "Amazon.DynamoDB.API.Request.GetItem.ReturnConsumedCapacity",
+    "Amazon.DynamoDB.API.Request.GetResourcePolicy",
+    "Amazon.DynamoDB.API.Request.ImportTable",
+    "Amazon.DynamoDB.API.Request.ImportTable.InputCompressionType",
+    "Amazon.DynamoDB.API.Request.ImportTable.InputFormat",
+    "Amazon.DynamoDB.API.Request.ListBackups",
+    "Amazon.DynamoDB.API.Request.ListBackups.BackupType",
+    "Amazon.DynamoDB.API.Request.ListBulkOperations",
+    "Amazon.DynamoDB.API.Request.ListContributorInsights",
+    "Amazon.DynamoDB.API.Request.ListExports",
+    "Amazon.DynamoDB.API.Request.ListGlobalTables",
+    "Amazon.DynamoDB.API.Request.ListImports",
+    "Amazon.DynamoDB.API.Request.ListTables",
+    "Amazon.DynamoDB.API.Request.ListTagsOfResource",
+    "Amazon.DynamoDB.API.Request.PutItem",
+    "Amazon.DynamoDB.API.Request.PutItem.ConditionalOperator",
+    "Amazon.DynamoDB.API.Request.PutItem.ReturnConsumedCapacity",
+    "Amazon.DynamoDB.API.Request.PutItem.ReturnItemCollectionMetrics",
+    "Amazon.DynamoDB.API.Request.PutItem.ReturnValues",
+    "Amazon.DynamoDB.API.Request.PutItem.ReturnValuesOnConditionCheckFailure",
+    "Amazon.DynamoDB.API.Request.PutResourcePolicy",
+    "Amazon.DynamoDB.API.Request.Query",
+    "Amazon.DynamoDB.API.Request.Query.ConditionalOperator",
+    "Amazon.DynamoDB.API.Request.Query.ReturnConsumedCapacity",
+    "Amazon.DynamoDB.API.Request.Query.Select",
+    "Amazon.DynamoDB.API.Request.RestoreTableFromBackup",
+    "Amazon.DynamoDB.API.Request.RestoreTableFromBackup.BillingModeOverride",
+    "Amazon.DynamoDB.API.Request.RestoreTableToPointInTime",
+    "Amazon.DynamoDB.API.Request.RestoreTableToPointInTime.BillingModeOverride",
+    "Amazon.DynamoDB.API.Request.Scan",
+    "Amazon.DynamoDB.API.Request.Scan.ConditionalOperator",
+    "Amazon.DynamoDB.API.Request.Scan.ReturnConsumedCapacity",
+    "Amazon.DynamoDB.API.Request.Scan.Select",
+    "Amazon.DynamoDB.API.Request.SearchVectors",
+    "Amazon.DynamoDB.API.Request.SearchVectors.ReturnConsumedCapacity",
+    "Amazon.DynamoDB.API.Request.StartBulkPutItems",
+    "Amazon.DynamoDB.API.Request.StartBulkPutItems.PerformanceTier",
+    "Amazon.DynamoDB.API.Request.TagResource",
+    "Amazon.DynamoDB.API.Request.TransactGetItems",
+    "Amazon.DynamoDB.API.Request.TransactGetItems.ReturnConsumedCapacity",
+    "Amazon.DynamoDB.API.Request.TransactWriteItems",
+    "Amazon.DynamoDB.API.Request.TransactWriteItems.ReturnConsumedCapacity",
+    "Amazon.DynamoDB.API.Request.TransactWriteItems.ReturnItemCollectionMetrics",
+    "Amazon.DynamoDB.API.Request.UntagResource",
+    "Amazon.DynamoDB.API.Request.UpdateContinuousBackups",
+    "Amazon.DynamoDB.API.Request.UpdateContributorInsights",
+    "Amazon.DynamoDB.API.Request.UpdateContributorInsights.ContributorInsightsAction",
+    "Amazon.DynamoDB.API.Request.UpdateContributorInsights.ContributorInsightsMode",
+    "Amazon.DynamoDB.API.Request.UpdateGlobalTable",
+    "Amazon.DynamoDB.API.Request.UpdateGlobalTableSettings",
+    "Amazon.DynamoDB.API.Request.UpdateGlobalTableSettings.GlobalTableBillingMode",
+    "Amazon.DynamoDB.API.Request.UpdateItem",
+    "Amazon.DynamoDB.API.Request.UpdateItem.ConditionalOperator",
+    "Amazon.DynamoDB.API.Request.UpdateItem.ReturnConsumedCapacity",
+    "Amazon.DynamoDB.API.Request.UpdateItem.ReturnItemCollectionMetrics",
+    "Amazon.DynamoDB.API.Request.UpdateItem.ReturnValues",
+    "Amazon.DynamoDB.API.Request.UpdateItem.ReturnValuesOnConditionCheckFailure",
+    "Amazon.DynamoDB.API.Request.UpdateKinesisStreamingDestination",
+    "Amazon.DynamoDB.API.Request.UpdateTable",
+    "Amazon.DynamoDB.API.Request.UpdateTable.BillingMode",
+    "Amazon.DynamoDB.API.Request.UpdateTable.GlobalTableSettingsReplicationMode",
+    "Amazon.DynamoDB.API.Request.UpdateTable.MultiRegionConsistency",
+    "Amazon.DynamoDB.API.Request.UpdateTable.TableClass",
+    "Amazon.DynamoDB.API.Request.UpdateTableReplicaAutoScaling",
+    "Amazon.DynamoDB.API.Request.UpdateTimeToLive",
+    "Amazon.DynamoDB.AttributeDefinition.AttributeType",
+    "Amazon.DynamoDB.AttributeValueUpdate.Action",
+    "Amazon.DynamoDB.BackupDetails.BackupStatus",
+    "Amazon.DynamoDB.BackupDetails.BackupType",
+    "Amazon.DynamoDB.BackupSummary.BackupStatus",
+    "Amazon.DynamoDB.BackupSummary.BackupType",
+    "Amazon.DynamoDB.BatchStatementError.Code",
+    "Amazon.DynamoDB.BatchStatementRequest.ReturnValuesOnConditionCheckFailure",
+    "Amazon.DynamoDB.BillingModeSummary.BillingMode",
+    "Amazon.DynamoDB.BulkOperationDescription.BulkOperationStatus",
+    "Amazon.DynamoDB.BulkOperationDescription.PerformanceTier",
+    "Amazon.DynamoDB.BulkOperationSummary.BulkOperationStatus",
+    "Amazon.DynamoDB.CancelBulkOperationOutput.BulkOperationStatus",
+    "Amazon.DynamoDB.Condition.ComparisonOperator",
+    "Amazon.DynamoDB.ConditionCheck.ReturnValuesOnConditionCheckFailure",
+    "Amazon.DynamoDB.ContinuousBackupsDescription.ContinuousBackupsStatus",
+    "Amazon.DynamoDB.ContributorInsightsSummary.ContributorInsightsMode",
+    "Amazon.DynamoDB.ContributorInsightsSummary.ContributorInsightsStatus",
+    "Amazon.DynamoDB.CreateReplicationGroupMemberAction.TableClassOverride",
+    "Amazon.DynamoDB.CreateVectorIndexAction.DistanceFunction",
+    "Amazon.DynamoDB.Delete.ReturnValuesOnConditionCheckFailure",
+    "Amazon.DynamoDB.DescribeContributorInsightsOutput.ContributorInsightsMode",
+    "Amazon.DynamoDB.DescribeContributorInsightsOutput.ContributorInsightsStatus",
+    "Amazon.DynamoDB.DisassociateReplicationGroupMemberAction.DisassociationMode",
+    "Amazon.DynamoDB.EnableKinesisStreamingConfiguration.ApproximateCreationDateTimePrecision",
+    "Amazon.DynamoDB.ExpectedAttributeValue.ComparisonOperator",
+    "Amazon.DynamoDB.ExportDescription.ExportFormat",
+    "Amazon.DynamoDB.ExportDescription.ExportStatus",
+    "Amazon.DynamoDB.ExportDescription.ExportType",
+    "Amazon.DynamoDB.ExportDescription.S3SseAlgorithm",
+    "Amazon.DynamoDB.ExportSummary.ExportStatus",
+    "Amazon.DynamoDB.ExportSummary.ExportType",
+    "Amazon.DynamoDB.GlobalSecondaryIndexDescription.IndexStatus",
+    "Amazon.DynamoDB.GlobalSecondaryIndexWarmThroughputDescription.Status",
+    "Amazon.DynamoDB.GlobalTableDescription.GlobalTableStatus",
+    "Amazon.DynamoDB.GlobalTableWitnessDescription.WitnessStatus",
+    "Amazon.DynamoDB.ImportSummary.ImportStatus",
+    "Amazon.DynamoDB.ImportSummary.InputFormat",
+    "Amazon.DynamoDB.ImportTableDescription.ImportStatus",
+    "Amazon.DynamoDB.ImportTableDescription.InputCompressionType",
+    "Amazon.DynamoDB.ImportTableDescription.InputFormat",
+    "Amazon.DynamoDB.IncrementalExportSpecification.ExportViewType",
+    "Amazon.DynamoDB.InputS3Configuration.InputCompressionType",
+    "Amazon.DynamoDB.InputS3Configuration.InputFormat",
+    "Amazon.DynamoDB.KeySchemaElement.KeyType",
+    "Amazon.DynamoDB.KinesisDataStreamDestination.ApproximateCreationDateTimePrecision",
+    "Amazon.DynamoDB.KinesisDataStreamDestination.DestinationStatus",
+    "Amazon.DynamoDB.KinesisStreamingDestinationOutput.DestinationStatus",
+    "Amazon.DynamoDB.OutputS3Configuration.OutputType",
+    "Amazon.DynamoDB.OutputS3Configuration.S3SseAlgorithm",
+    "Amazon.DynamoDB.ParameterizedStatement.ReturnValuesOnConditionCheckFailure",
+    "Amazon.DynamoDB.PointInTimeRecoveryDescription.PointInTimeRecoveryStatus",
+    "Amazon.DynamoDB.Projection.ProjectionType",
+    "Amazon.DynamoDB.Put.ReturnValuesOnConditionCheckFailure",
+    "Amazon.DynamoDB.ReplicaAutoScalingDescription.ReplicaStatus",
+    "Amazon.DynamoDB.ReplicaDescription.GlobalTableSettingsReplicationMode",
+    "Amazon.DynamoDB.ReplicaDescription.ReplicaStatus",
+    "Amazon.DynamoDB.ReplicaGlobalSecondaryIndexAutoScalingDescription.IndexStatus",
+    "Amazon.DynamoDB.ReplicaGlobalSecondaryIndexSettingsDescription.IndexStatus",
+    "Amazon.DynamoDB.ReplicaSettingsDescription.ReplicaStatus",
+    "Amazon.DynamoDB.ReplicaSettingsUpdate.ReplicaTableClass",
+    "Amazon.DynamoDB.SSEDescription.SSEType",
+    "Amazon.DynamoDB.SSEDescription.Status",
+    "Amazon.DynamoDB.SSESpecification.SSEType",
+    "Amazon.DynamoDB.SearchSchemaElement.SearchSchemaElementType",
+    "Amazon.DynamoDB.SourceTableDetails.BillingMode",
+    "Amazon.DynamoDB.StreamSpecification.StreamViewType",
+    "Amazon.DynamoDB.TableAutoScalingDescription.TableStatus",
+    "Amazon.DynamoDB.TableClassSummary.TableClass",
+    "Amazon.DynamoDB.TableCreationParameters.BillingMode",
+    "Amazon.DynamoDB.TableDescription.GlobalTableSettingsReplicationMode",
+    "Amazon.DynamoDB.TableDescription.MultiRegionConsistency",
+    "Amazon.DynamoDB.TableDescription.TableStatus",
+    "Amazon.DynamoDB.TableWarmThroughputDescription.Status",
+    "Amazon.DynamoDB.TimeToLiveDescription.TimeToLiveStatus",
+    "Amazon.DynamoDB.Update.ReturnValuesOnConditionCheckFailure",
+    "Amazon.DynamoDB.UpdateContributorInsightsOutput.ContributorInsightsMode",
+    "Amazon.DynamoDB.UpdateContributorInsightsOutput.ContributorInsightsStatus",
+    "Amazon.DynamoDB.UpdateKinesisStreamingConfiguration.ApproximateCreationDateTimePrecision",
+    "Amazon.DynamoDB.UpdateKinesisStreamingDestinationOutput.DestinationStatus",
+    "Amazon.DynamoDB.UpdateReplicationGroupMemberAction.TableClassOverride",
+    "Amazon.DynamoDB.VectorIndex.DistanceFunction",
+    "Amazon.DynamoDB.VectorIndexDescription.DistanceFunction",
+    "Amazon.DynamoDB.VectorIndexDescription.IndexStatus",
+    "Amazon.DynamoDB.VectorIndexInfo.DistanceFunction"
+  ],
+  "operations": {
+    "POST /#X-Amz-Target=DynamoDB_20120810.BatchExecuteStatement": "batchExecuteStatement(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.BatchGetItem": "batchGetItem(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.BatchWriteItem": "batchWriteItem(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.CancelBulkOperation": "cancelBulkOperation(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.CreateBackup": "createBackup(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.CreateGlobalTable": "createGlobalTable(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.CreateTable": "createTable(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DeleteBackup": "deleteBackup(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DeleteItem": "deleteItem(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DeleteResourcePolicy": "deleteResourcePolicy(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DeleteTable": "deleteTable(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DescribeBackup": "describeBackup(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DescribeBulkOperation": "describeBulkOperation(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DescribeContinuousBackups": "describeContinuousBackups(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DescribeContributorInsights": "describeContributorInsights(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DescribeEndpoints": "describeEndpoints(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DescribeExport": "describeExport(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DescribeGlobalTable": "describeGlobalTable(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DescribeGlobalTableSettings": "describeGlobalTableSettings(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DescribeImport": "describeImport(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DescribeKinesisStreamingDestination": "describeKinesisStreamingDestination(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DescribeLimits": "describeLimits(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DescribeTable": "describeTable(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DescribeTableReplicaAutoScaling": "describeTableReplicaAutoScaling(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DescribeTimeToLive": "describeTimeToLive(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.DisableKinesisStreamingDestination": "disableKinesisStreamingDestination(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.EnableKinesisStreamingDestination": "enableKinesisStreamingDestination(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.ExecuteStatement": "executeStatement(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.ExecuteTransaction": "executeTransaction(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.ExportTableToPointInTime": "exportTableToPointInTime(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.GetItem": "getItem(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.GetResourcePolicy": "getResourcePolicy(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.ImportTable": "importTable(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.ListBackups": "listBackups(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.ListBulkOperations": "listBulkOperations(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.ListContributorInsights": "listContributorInsights(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.ListExports": "listExports(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.ListGlobalTables": "listGlobalTables(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.ListImports": "listImports(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.ListTables": "listTables(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.ListTagsOfResource": "listTagsOfResource(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.PutItem": "putItem(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.PutResourcePolicy": "putResourcePolicy(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.Query": "query(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.RestoreTableFromBackup": "restoreTableFromBackup(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.RestoreTableToPointInTime": "restoreTableToPointInTime(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.Scan": "scan(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.SearchVectors": "searchVectors(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.StartBulkPutItems": "startBulkPutItems(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.TagResource": "tagResource(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.TransactGetItems": "transactGetItems(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.TransactWriteItems": "transactWriteItems(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.UntagResource": "untagResource(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.UpdateContinuousBackups": "updateContinuousBackups(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.UpdateContributorInsights": "updateContributorInsights(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.UpdateGlobalTable": "updateGlobalTable(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.UpdateGlobalTableSettings": "updateGlobalTableSettings(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.UpdateItem": "updateItem(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.UpdateKinesisStreamingDestination": "updateKinesisStreamingDestination(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.UpdateTable": "updateTable(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.UpdateTableReplicaAutoScaling": "updateTableReplicaAutoScaling(_:)",
+    "POST /#X-Amz-Target=DynamoDB_20120810.UpdateTimeToLive": "updateTimeToLive(_:)"
+  },
+  "types": {
+    "ArchivalSummary": "ArchivalSummary",
+    "AttributeDefinition": "AttributeDefinition",
+    "AttributeValue": "AttributeValue",
+    "AttributeValueUpdate": "AttributeValueUpdate",
+    "AutoScalingPolicyDescription": "AutoScalingPolicyDescription",
+    "AutoScalingPolicyUpdate": "AutoScalingPolicyUpdate",
+    "AutoScalingSettingsDescription": "AutoScalingSettingsDescription",
+    "AutoScalingSettingsUpdate": "AutoScalingSettingsUpdate",
+    "AutoScalingTargetTrackingScalingPolicyConfigurationDescription": "AutoScalingTargetTrackingScalingPolicyConfigurationDescription",
+    "AutoScalingTargetTrackingScalingPolicyConfigurationUpdate": "AutoScalingTargetTrackingScalingPolicyConfigurationUpdate",
+    "BackupDescription": "BackupDescription",
+    "BackupDetails": "BackupDetails",
+    "BackupSummary": "BackupSummary",
+    "BatchExecuteStatementOutput": "BatchExecuteStatementOutput",
+    "BatchGetItemOutput": "BatchGetItemOutput",
+    "BatchStatementError": "BatchStatementError",
+    "BatchStatementRequest": "BatchStatementRequest",
+    "BatchStatementResponse": "BatchStatementResponse",
+    "BatchWriteItemOutput": "BatchWriteItemOutput",
+    "BillingModeSummary": "BillingModeSummary",
+    "BulkOperationBytes": "BulkOperationBytes",
+    "BulkOperationDescription": "BulkOperationDescription",
+    "BulkOperationSummary": "BulkOperationSummary",
+    "BulkOperationTableDetail": "BulkOperationTableDetail",
+    "BulkOperationUsage": "BulkOperationUsage",
+    "BulkOperationVectorBytes": "BulkOperationVectorBytes",
+    "CancelBulkOperationOutput": "CancelBulkOperationOutput",
+    "Capacity": "Capacity",
+    "Condition": "Condition",
+    "ConditionCheck": "ConditionCheck",
+    "ConsumedCapacity": "ConsumedCapacity",
+    "ContinuousBackupsDescription": "ContinuousBackupsDescription",
+    "ContributorInsightsSummary": "ContributorInsightsSummary",
+    "CreateBackupOutput": "CreateBackupOutput",
+    "CreateGlobalSecondaryIndexAction": "CreateGlobalSecondaryIndexAction",
+    "CreateGlobalTableOutput": "CreateGlobalTableOutput",
+    "CreateGlobalTableWitnessGroupMemberAction": "CreateGlobalTableWitnessGroupMemberAction",
+    "CreateReplicaAction": "CreateReplicaAction",
+    "CreateReplicationGroupMemberAction": "CreateReplicationGroupMemberAction",
+    "CreateTableOutput": "CreateTableOutput",
+    "CreateVectorIndexAction": "CreateVectorIndexAction",
+    "CsvOptions": "CsvOptions",
+    "Delete": "Delete",
+    "DeleteBackupOutput": "DeleteBackupOutput",
+    "DeleteGlobalSecondaryIndexAction": "DeleteGlobalSecondaryIndexAction",
+    "DeleteGlobalTableWitnessGroupMemberAction": "DeleteGlobalTableWitnessGroupMemberAction",
+    "DeleteItemOutput": "DeleteItemOutput",
+    "DeleteReplicaAction": "DeleteReplicaAction",
+    "DeleteReplicationGroupMemberAction": "DeleteReplicationGroupMemberAction",
+    "DeleteRequest": "DeleteRequest",
+    "DeleteResourcePolicyOutput": "DeleteResourcePolicyOutput",
+    "DeleteTableOutput": "DeleteTableOutput",
+    "DeleteVectorIndexAction": "DeleteVectorIndexAction",
+    "DescribeBackupOutput": "DescribeBackupOutput",
+    "DescribeBulkOperationOutput": "DescribeBulkOperationOutput",
+    "DescribeContinuousBackupsOutput": "DescribeContinuousBackupsOutput",
+    "DescribeContributorInsightsOutput": "DescribeContributorInsightsOutput",
+    "DescribeEndpointsResponse": "DescribeEndpointsResponse",
+    "DescribeExportOutput": "DescribeExportOutput",
+    "DescribeGlobalTableOutput": "DescribeGlobalTableOutput",
+    "DescribeGlobalTableSettingsOutput": "DescribeGlobalTableSettingsOutput",
+    "DescribeImportOutput": "DescribeImportOutput",
+    "DescribeKinesisStreamingDestinationOutput": "DescribeKinesisStreamingDestinationOutput",
+    "DescribeLimitsOutput": "DescribeLimitsOutput",
+    "DescribeTableOutput": "DescribeTableOutput",
+    "DescribeTableReplicaAutoScalingOutput": "DescribeTableReplicaAutoScalingOutput",
+    "DescribeTimeToLiveOutput": "DescribeTimeToLiveOutput",
+    "DisassociateReplicationGroupMemberAction": "DisassociateReplicationGroupMemberAction",
+    "EnableKinesisStreamingConfiguration": "EnableKinesisStreamingConfiguration",
+    "Endpoint": "Endpoint",
+    "ExecuteStatementOutput": "ExecuteStatementOutput",
+    "ExecuteTransactionOutput": "ExecuteTransactionOutput",
+    "ExpectedAttributeValue": "ExpectedAttributeValue",
+    "ExportDescription": "ExportDescription",
+    "ExportSummary": "ExportSummary",
+    "ExportTableToPointInTimeOutput": "ExportTableToPointInTimeOutput",
+    "FailureException": "FailureException",
+    "FilterSpecification": "FilterSpecification",
+    "Get": "Get",
+    "GetItemOutput": "GetItemOutput",
+    "GetResourcePolicyOutput": "GetResourcePolicyOutput",
+    "GlobalSecondaryIndex": "GlobalSecondaryIndex",
+    "GlobalSecondaryIndexAutoScalingUpdate": "GlobalSecondaryIndexAutoScalingUpdate",
+    "GlobalSecondaryIndexDescription": "GlobalSecondaryIndexDescription",
+    "GlobalSecondaryIndexInfo": "GlobalSecondaryIndexInfo",
+    "GlobalSecondaryIndexUpdate": "GlobalSecondaryIndexUpdate",
+    "GlobalSecondaryIndexWarmThroughputDescription": "GlobalSecondaryIndexWarmThroughputDescription",
+    "GlobalTable": "GlobalTable",
+    "GlobalTableDescription": "GlobalTableDescription",
+    "GlobalTableGlobalSecondaryIndexSettingsUpdate": "GlobalTableGlobalSecondaryIndexSettingsUpdate",
+    "GlobalTableWitnessDescription": "GlobalTableWitnessDescription",
+    "GlobalTableWitnessGroupUpdate": "GlobalTableWitnessGroupUpdate",
+    "ImportSummary": "ImportSummary",
+    "ImportTableDescription": "ImportTableDescription",
+    "ImportTableOutput": "ImportTableOutput",
+    "IncrementalExportSpecification": "IncrementalExportSpecification",
+    "InputFormatOptions": "InputFormatOptions",
+    "InputS3Configuration": "InputS3Configuration",
+    "ItemCollectionMetrics": "ItemCollectionMetrics",
+    "ItemResponse": "ItemResponse",
+    "KeySchemaElement": "KeySchemaElement",
+    "KeysAndAttributes": "KeysAndAttributes",
+    "KinesisDataStreamDestination": "KinesisDataStreamDestination",
+    "KinesisStreamingDestinationOutput": "KinesisStreamingDestinationOutput",
+    "ListBackupsOutput": "ListBackupsOutput",
+    "ListBulkOperationsOutput": "ListBulkOperationsOutput",
+    "ListContributorInsightsOutput": "ListContributorInsightsOutput",
+    "ListExportsOutput": "ListExportsOutput",
+    "ListGlobalTablesOutput": "ListGlobalTablesOutput",
+    "ListImportsOutput": "ListImportsOutput",
+    "ListTablesOutput": "ListTablesOutput",
+    "ListTagsOfResourceOutput": "ListTagsOfResourceOutput",
+    "LocalSecondaryIndex": "LocalSecondaryIndex",
+    "LocalSecondaryIndexDescription": "LocalSecondaryIndexDescription",
+    "LocalSecondaryIndexInfo": "LocalSecondaryIndexInfo",
+    "OnDemandThroughput": "OnDemandThroughput",
+    "OnDemandThroughputOverride": "OnDemandThroughputOverride",
+    "OutputS3Configuration": "OutputS3Configuration",
+    "ParameterizedStatement": "ParameterizedStatement",
+    "PointInTimeRecoveryDescription": "PointInTimeRecoveryDescription",
+    "PointInTimeRecoverySpecification": "PointInTimeRecoverySpecification",
+    "Projection": "Projection",
+    "ProvisionedThroughput": "ProvisionedThroughput",
+    "ProvisionedThroughputDescription": "ProvisionedThroughputDescription",
+    "ProvisionedThroughputOverride": "ProvisionedThroughputOverride",
+    "Put": "Put",
+    "PutItemOutput": "PutItemOutput",
+    "PutRequest": "PutRequest",
+    "PutResourcePolicyOutput": "PutResourcePolicyOutput",
+    "QueryOutput": "QueryOutput",
+    "Replica": "Replica",
+    "ReplicaAutoScalingDescription": "ReplicaAutoScalingDescription",
+    "ReplicaAutoScalingUpdate": "ReplicaAutoScalingUpdate",
+    "ReplicaDescription": "ReplicaDescription",
+    "ReplicaGlobalSecondaryIndex": "ReplicaGlobalSecondaryIndex",
+    "ReplicaGlobalSecondaryIndexAutoScalingDescription": "ReplicaGlobalSecondaryIndexAutoScalingDescription",
+    "ReplicaGlobalSecondaryIndexAutoScalingUpdate": "ReplicaGlobalSecondaryIndexAutoScalingUpdate",
+    "ReplicaGlobalSecondaryIndexDescription": "ReplicaGlobalSecondaryIndexDescription",
+    "ReplicaGlobalSecondaryIndexSettingsDescription": "ReplicaGlobalSecondaryIndexSettingsDescription",
+    "ReplicaGlobalSecondaryIndexSettingsUpdate": "ReplicaGlobalSecondaryIndexSettingsUpdate",
+    "ReplicaSettingsDescription": "ReplicaSettingsDescription",
+    "ReplicaSettingsUpdate": "ReplicaSettingsUpdate",
+    "ReplicaUpdate": "ReplicaUpdate",
+    "ReplicationGroupUpdate": "ReplicationGroupUpdate",
+    "RestoreSummary": "RestoreSummary",
+    "RestoreTableFromBackupOutput": "RestoreTableFromBackupOutput",
+    "RestoreTableToPointInTimeOutput": "RestoreTableToPointInTimeOutput",
+    "S3BucketSource": "S3BucketSource",
+    "SSEDescription": "SSEDescription",
+    "SSESpecification": "SSESpecification",
+    "ScanOutput": "ScanOutput",
+    "SearchResultItem": "SearchResultItem",
+    "SearchSchemaElement": "SearchSchemaElement",
+    "SearchVectorsOutput": "SearchVectorsOutput",
+    "SourceTableDetails": "SourceTableDetails",
+    "SourceTableFeatureDetails": "SourceTableFeatureDetails",
+    "StartBulkPutItemsOutput": "StartBulkPutItemsOutput",
+    "StreamSpecification": "StreamSpecification",
+    "TableAutoScalingDescription": "TableAutoScalingDescription",
+    "TableClassSummary": "TableClassSummary",
+    "TableCreationParameters": "TableCreationParameters",
+    "TableDescription": "TableDescription",
+    "TableWarmThroughputDescription": "TableWarmThroughputDescription",
+    "Tag": "Tag",
+    "TimeToLiveDescription": "TimeToLiveDescription",
+    "TimeToLiveSpecification": "TimeToLiveSpecification",
+    "TransactGetItem": "TransactGetItem",
+    "TransactGetItemsOutput": "TransactGetItemsOutput",
+    "TransactWriteItem": "TransactWriteItem",
+    "TransactWriteItemsOutput": "TransactWriteItemsOutput",
+    "Update": "Update",
+    "UpdateContinuousBackupsOutput": "UpdateContinuousBackupsOutput",
+    "UpdateContributorInsightsOutput": "UpdateContributorInsightsOutput",
+    "UpdateGlobalSecondaryIndexAction": "UpdateGlobalSecondaryIndexAction",
+    "UpdateGlobalTableOutput": "UpdateGlobalTableOutput",
+    "UpdateGlobalTableSettingsOutput": "UpdateGlobalTableSettingsOutput",
+    "UpdateItemOutput": "UpdateItemOutput",
+    "UpdateKinesisStreamingConfiguration": "UpdateKinesisStreamingConfiguration",
+    "UpdateKinesisStreamingDestinationOutput": "UpdateKinesisStreamingDestinationOutput",
+    "UpdateReplicationGroupMemberAction": "UpdateReplicationGroupMemberAction",
+    "UpdateTableOutput": "UpdateTableOutput",
+    "UpdateTableReplicaAutoScalingOutput": "UpdateTableReplicaAutoScalingOutput",
+    "UpdateTimeToLiveOutput": "UpdateTimeToLiveOutput",
+    "VectorAttributeDefinition": "VectorAttributeDefinition",
+    "VectorCapacity": "VectorCapacity",
+    "VectorIndex": "VectorIndex",
+    "VectorIndexDescription": "VectorIndexDescription",
+    "VectorIndexInfo": "VectorIndexInfo",
+    "VectorIndexUpdate": "VectorIndexUpdate",
+    "WarmThroughput": "WarmThroughput",
+    "WriteRequest": "WriteRequest"
+  }
+}
