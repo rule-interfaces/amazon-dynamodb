@@ -66,6 +66,7 @@ extension Amazon.DynamoDB {
         @Named("VectorIndexes")
         public var vectorIndexes: [Amazon.DynamoDB.VectorIndexDescription]?
 
+        @inline(never)
         public init(
             attributeDefinitions: [Amazon.DynamoDB.AttributeDefinition]? = nil,
             tableName: String? = nil,

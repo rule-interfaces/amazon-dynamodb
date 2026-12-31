@@ -8,6 +8,7 @@ extension Amazon.DynamoDB {
         @Named("Table")
         public var table: Amazon.DynamoDB.TableDescription?
 
+        @inline(never)
         public init(table: Amazon.DynamoDB.TableDescription? = nil) {
             self.table = table
         }
