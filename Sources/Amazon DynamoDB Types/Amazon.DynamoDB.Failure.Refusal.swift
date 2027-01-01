@@ -49,22 +49,21 @@ extension Amazon.DynamoDB.Failure.Refusal: Coding {
         buffer.content = nil
         buffer.headers.remove(.contentType)
         guard let reason else { return }
-        var text: [UInt8] = []
+        let text: [Byte]
         do throws(JSON.Error) {
-            try Amazon.DynamoDB.Failure.Explanation.coder.serialize(
+            text = try Amazon.DynamoDB.Failure.Explanation.coder.serialize(
                 .init(
                     type: reason.code,
                     message: reason.message,
                     item: reason.item,
                     cancellations: reason.cancellations,
                     throttles: reason.throttles
-                ),
-                into: &text
+                )
             )
         } catch {
             throw .unprintable
         }
-        buffer.content = text.map(Byte.init(bitPattern:))
+        buffer.content = text
         buffer.headers.append(HTTP.Field(name: .contentType, value: .init(unchecked: "application/x-amz-json-1.0")))
         if let request = reason.request { buffer.headers.append(HTTP.Field(name: Self.request, value: .init(unchecked: request))) }
     }
