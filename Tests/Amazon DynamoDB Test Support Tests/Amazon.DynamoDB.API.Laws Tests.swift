@@ -12,7 +12,7 @@ extension `Amazon.DynamoDB.API.Laws Tests` {
         let sent = try Amazon.DynamoDB.API.router.request(for: call).content
         let database = Amazon.DynamoDB.API(sending: { (asked: HTTP.Router.Request) async throws(Never) -> HTTP.Router.Response in
             guard asked.content == sent else { return HTTP.Router.Response(status: .notFound) }
-            return HTTP.Router.Response(status: .ok, headers: [], content: "{\"Item\":{\"Year\":{\"N\":\"1999\"}}}".utf8.map(Byte.init(bitPattern:)))
+            return HTTP.Router.Response(status: .ok, headers: [], content: [Byte](utf8: "{\"Item\":{\"Year\":{\"N\":\"1999\"}}}"))
         })
 
         #expect(try Amazon.DynamoDB.API.Laws.reads(call))
